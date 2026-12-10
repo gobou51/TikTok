@@ -1,1 +1,2 @@
-# gobou-hub.github.io
+# リスナーページ
+https://gobou51.f5.si/
